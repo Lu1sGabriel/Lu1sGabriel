@@ -54,6 +54,11 @@
   Featured Projects
 </h2>
 
+<p align="center">
+  🚧 <b>Both projects are still being built and improved.</b> Updates don't follow a fixed schedule: I also have projects
+  under way at work, and I move these personal ones forward whenever I have free time.
+</p>
+
 <!--
   To add a project: copy the <table> block below (from <table> to </table>),
   paste it right under this one and swap the icon, name, links, image, description and badges.
@@ -76,6 +81,7 @@
         <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
         <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
         <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS" />
+        <img src="https://img.shields.io/badge/status-in%20development-bb9af7?style=flat-square" alt="status: in development" />
         <img src="https://img.shields.io/github/v/release/Lu1sGabriel/taskbeat?style=flat-square&label=release&color=bb9af7" alt="Latest release" />
         <img src="https://img.shields.io/github/license/Lu1sGabriel/taskbeat?style=flat-square&color=7aa2f7" alt="License" />
         <img src="https://img.shields.io/github/stars/Lu1sGabriel/taskbeat?style=flat-square&color=e0af68" alt="Stars" />
@@ -98,6 +104,50 @@
       <p>
         <a href="https://github.com/Lu1sGabriel/taskbeat/releases/latest"><img src="https://img.shields.io/badge/Download-bb9af7?style=for-the-badge&logo=github&logoColor=white" alt="Download" /></a>
         <a href="https://github.com/Lu1sGabriel/taskbeat"><img src="https://img.shields.io/badge/View%20repository-1a1b27?style=for-the-badge&logo=github&logoColor=white" alt="View repository" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center">
+      <br />
+      <a href="https://github.com/Lu1sGabriel/botbullpen">
+        <img src="resources/botbullpen-icon.png" alt="BotBullpen icon" width="84" />
+      </a>
+      <h3>
+        <a href="https://github.com/Lu1sGabriel/botbullpen">BotBullpen</a>
+      </h3>
+      <p>
+        <i>AI coding agents at work, as people in a living pixel art office.</i>
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+        <img src="https://img.shields.io/badge/Bevy-232326?style=flat-square&logo=bevy&logoColor=white" alt="Bevy" />
+        <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
+        <img src="https://img.shields.io/badge/status-in%20development-bb9af7?style=flat-square" alt="status: in development" />
+        <img src="https://img.shields.io/github/license/Lu1sGabriel/botbullpen?style=flat-square&color=7aa2f7" alt="License" />
+        <img src="https://img.shields.io/github/stars/Lu1sGabriel/botbullpen?style=flat-square&color=e0af68" alt="Stars" />
+      </p>
+      <a href="https://github.com/Lu1sGabriel/botbullpen">
+        <img src="https://raw.githubusercontent.com/Lu1sGabriel/botbullpen/main/docs/imagens/escritorio.gif" alt="BotBullpen demo: the orchestrator hands over the plan, the implementers work and the reviewers start reading" width="100%" />
+      </a>
+      <p>
+        Pick a project and describe the task: one agent plans, another writes the code and a third reviews the diff.
+        You follow it all in the office, answer their permission requests and check the result yourself.
+        Built by directing AI agents: I defined the product and made the calls.
+      </p>
+      <table>
+        <tr>
+          <td align="center" width="25%">🎨<br /><b>Art made of code</b><br /><sub>no image files</sub></td>
+          <td align="center" width="25%">🖱️<br /><b>You decide</b><br /><sub>only a click allows</sub></td>
+          <td align="center" width="25%">🧪<br /><b>1,600+ tests</b><br /><sub>automated</sub></td>
+          <td align="center" width="25%">🦀<br /><b>Native Rust</b><br /><sub>Bevy + egui</sub></td>
+        </tr>
+      </table>
+      <p>
+        <a href="https://github.com/Lu1sGabriel/botbullpen"><img src="https://img.shields.io/badge/View%20repository-1a1b27?style=for-the-badge&logo=github&logoColor=white" alt="View repository" /></a>
       </p>
     </td>
   </tr>

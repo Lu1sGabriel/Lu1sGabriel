@@ -54,6 +54,11 @@
   Projetos em Destaque
 </h2>
 
+<p align="center">
+  🚧 <b>Os dois projetos ainda estão sendo construídos e melhorados.</b> As atualizações não têm data fixa: também tenho projetos
+  em andamento na empresa, e avanço estes, que são pessoais, sempre que tenho um tempo livre.
+</p>
+
 <!--
   To add a project: copy the <table> block below (from <table> to </table>),
   paste it right under this one and swap the icon, name, links, image, description and badges.
@@ -76,6 +81,7 @@
         <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
         <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
         <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS" />
+        <img src="https://img.shields.io/badge/status-em%20desenvolvimento-bb9af7?style=flat-square" alt="status: em desenvolvimento" />
         <img src="https://img.shields.io/github/v/release/Lu1sGabriel/taskbeat?style=flat-square&label=vers%C3%A3o&color=bb9af7" alt="Última versão" />
         <img src="https://img.shields.io/github/license/Lu1sGabriel/taskbeat?style=flat-square&color=7aa2f7" alt="Licença" />
         <img src="https://img.shields.io/github/stars/Lu1sGabriel/taskbeat?style=flat-square&color=e0af68" alt="Estrelas" />
@@ -98,6 +104,50 @@
       <p>
         <a href="https://github.com/Lu1sGabriel/taskbeat/releases/latest"><img src="https://img.shields.io/badge/Baixar-bb9af7?style=for-the-badge&logo=github&logoColor=white" alt="Baixar" /></a>
         <a href="https://github.com/Lu1sGabriel/taskbeat"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-1a1b27?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center">
+      <br />
+      <a href="https://github.com/Lu1sGabriel/botbullpen">
+        <img src="resources/botbullpen-icon.png" alt="Ícone do BotBullpen" width="84" />
+      </a>
+      <h3>
+        <a href="https://github.com/Lu1sGabriel/botbullpen">BotBullpen</a>
+      </h3>
+      <p>
+        <i>Agentes de IA programando, como pessoas em um escritório vivo de pixel art.</i>
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+        <img src="https://img.shields.io/badge/Bevy-232326?style=flat-square&logo=bevy&logoColor=white" alt="Bevy" />
+        <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
+        <img src="https://img.shields.io/badge/status-em%20desenvolvimento-bb9af7?style=flat-square" alt="status: em desenvolvimento" />
+        <img src="https://img.shields.io/github/license/Lu1sGabriel/botbullpen?style=flat-square&color=7aa2f7" alt="License" />
+        <img src="https://img.shields.io/github/stars/Lu1sGabriel/botbullpen?style=flat-square&color=e0af68" alt="Stars" />
+      </p>
+      <a href="https://github.com/Lu1sGabriel/botbullpen">
+        <img src="https://raw.githubusercontent.com/Lu1sGabriel/botbullpen/main/docs/imagens/escritorio.gif" alt="Demonstração do BotBullpen: o orquestrador passa o plano, os implementadores trabalham e os revisores começam a ler" width="100%" />
+      </a>
+      <p>
+        Escolha um projeto e descreva a tarefa: um agente planeja, outro escreve o código e um terceiro revisa o diff.
+        Você acompanha tudo no escritório, responde aos pedidos de permissão e confere o resultado.
+        Feito dirigindo agentes de IA: eu defini o produto e tomei as decisões.
+      </p>
+      <table>
+        <tr>
+          <td align="center" width="25%">🎨<br /><b>Arte em código</b><br /><sub>sem arquivos de imagem</sub></td>
+          <td align="center" width="25%">🖱️<br /><b>Você decide</b><br /><sub>só um clique permite</sub></td>
+          <td align="center" width="25%">🧪<br /><b>+1.600 testes</b><br /><sub>automatizados</sub></td>
+          <td align="center" width="25%">🦀<br /><b>Rust nativo</b><br /><sub>Bevy + egui</sub></td>
+        </tr>
+      </table>
+      <p>
+        <a href="https://github.com/Lu1sGabriel/botbullpen"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-1a1b27?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório" /></a>
       </p>
     </td>
   </tr>
