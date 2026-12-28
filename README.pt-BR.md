@@ -48,6 +48,27 @@
   </tr>
 </table>
 
+<!-- ============================== WORK ============================== -->
+<h2 align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" alt="" height="36" align="center" />
+  Trabalho
+</h2>
+
+<h3 align="center">Agência CT4 · Full Stack Developer</h3>
+
+<p align="center">
+  Desenvolvo o sistema de gestão interno da agência, no <b>back-end</b> (Java e Spring Boot) e no <b>front-end</b>
+  (Angular e TypeScript). Até dezembro de 2026, foram mais de <b>240 pull requests meus aceitos</b> nos dois
+  repositórios, que são privados.
+</p>
+
+<p align="center">
+    <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+    <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+    <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+</p>
+
 <!-- ============================== PROJECTS ============================== -->
 <h2 align="center">
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" alt="" height="36" align="center" />
